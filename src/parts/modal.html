@@ -1,0 +1,60 @@
+<dialog class="modal" data-modal aria-labelledby="modalTitle" aria-describedby="modalText">
+    <div class="modal-card">
+      <button class="modal-close" type="button" aria-label="Close dialog" data-modal-close>×</button>
+      <div class="modal-icon" data-modal-icon hidden></div>
+      <h2 id="modalTitle" data-modal-title>Get in touch</h2>
+      <p id="modalText" data-modal-text>Tell us about your program, region and expected volumes. We will come back with the right people.</p>
+      <form class="modal-form x-cform" data-contact-form>
+        <fieldset class="x-cform__sec">
+          <legend>About you</legend>
+          <div class="x-cform__grid">
+            <label for="contactName">Full name<input id="contactName" name="name" type="text" autocomplete="name" placeholder="Your full name" required /></label>
+            <label for="contactEmail">Work email<input id="contactEmail" name="email" type="email" autocomplete="email" placeholder="name@company.com" required /></label>
+            <label for="contactCompany">Organization<input id="contactCompany" name="organization" type="text" autocomplete="organization" placeholder="Company or municipality" required /></label>
+            <label for="contactRole">Role <span class="x-cform__opt">optional</span><input id="contactRole" name="role" type="text" autocomplete="organization-title" placeholder="e.g. Head of Sustainability" /></label>
+            <label for="contactCountry">Country<input id="contactCountry" name="country" type="text" autocomplete="country-name" placeholder="e.g. Germany" required /></label>
+            <label for="contactPhone">Phone <span class="x-cform__opt">optional</span><input id="contactPhone" name="phone" type="tel" autocomplete="tel" placeholder="+49 40 …" /></label>
+          </div>
+        </fieldset>
+        <fieldset class="x-cform__sec">
+          <legend>I am a</legend>
+          <div class="x-chips">
+            <label class="x-chip"><input type="radio" name="type" value="Brand or retailer" required /><span>Brand or retailer</span></label>
+            <label class="x-chip"><input type="radio" name="type" value="Producer or importer" /><span>Producer or importer</span></label>
+            <label class="x-chip"><input type="radio" name="type" value="Municipality" /><span>Municipality</span></label>
+            <label class="x-chip"><input type="radio" name="type" value="Collector or logistics" /><span>Collector or logistics</span></label>
+            <label class="x-chip"><input type="radio" name="type" value="Sorter or recycler" /><span>Sorter or recycler</span></label>
+            <label class="x-chip"><input type="radio" name="type" value="Investor" /><span>Investor</span></label>
+            <label class="x-chip"><input type="radio" name="type" value="Other" /><span>Other</span></label>
+          </div>
+        </fieldset>
+        <fieldset class="x-cform__sec">
+          <legend>Interested in <span class="x-cform__opt">choose any</span></legend>
+          <div class="x-chips">
+            <label class="x-chip"><input type="checkbox" name="interest" value="Take-back programs" /><span>Take-back programs</span></label>
+            <label class="x-chip"><input type="checkbox" name="interest" value="Logistics" /><span>Logistics</span></label>
+            <label class="x-chip"><input type="checkbox" name="interest" value="Traceability with artusNet" /><span>Traceability with artusNet</span></label>
+            <label class="x-chip"><input type="checkbox" name="interest" value="Sorting and grading" /><span>Sorting and grading</span></label>
+            <label class="x-chip"><input type="checkbox" name="interest" value="Resale" /><span>Resale</span></label>
+            <label class="x-chip"><input type="checkbox" name="interest" value="EPR reporting" /><span>EPR reporting</span></label>
+            <label class="x-chip"><input type="checkbox" name="interest" value="Partnership" /><span>Partnership</span></label>
+            <label class="x-chip"><input type="checkbox" name="interest" value="Investment" /><span>Investment</span></label>
+            <label class="x-chip"><input type="checkbox" name="interest" value="Careers" /><span>Careers</span></label>
+          </div>
+        </fieldset>
+        <fieldset class="x-cform__sec">
+          <legend>Your request</legend>
+          <div class="x-cform__grid">
+            <label for="contactVolume">Expected volume<select id="contactVolume" name="volume"><option value="">Not sure yet</option><option>Under 100 tonnes a year</option><option>100 to 1,000 tonnes a year</option><option>1,000 to 10,000 tonnes a year</option><option>Over 10,000 tonnes a year</option></select></label>
+            <label for="contactTimeline">Timeline<select id="contactTimeline" name="timeline"><option value="">Just exploring</option><option>As soon as possible</option><option>Within 3 months</option><option>In 3 to 12 months</option></select></label>
+          </div>
+          <label for="contactMessage">Message<textarea id="contactMessage" name="message" rows="4" placeholder="Tell us about your program, the regions involved and anything else we should know."></textarea></label>
+        </fieldset>
+        <label class="x-cform__consent"><input type="checkbox" name="consent" required /><span>I agree that Artus may contact me about this request. See our <a href="privacy.html" target="_blank" rel="noopener">privacy policy</a>.</span></label>
+        <p class="form-note">Your email app opens with this request filled in, ready to send. You can also write to <a href="mailto:info@artus-tradehouse.com">info@artus-tradehouse.com</a>.</p>
+        <button class="button button--navy x-cform__send" type="submit">Send request <span aria-hidden="true">→</span></button>
+      </form>
+      <p class="modal-success" data-modal-success role="status" hidden><strong>Almost done.</strong> Your email app should now show your request. Press send there and it reaches our team.<span>Nothing opened? Write to <a href="mailto:info@artus-tradehouse.com">info@artus-tradehouse.com</a>.</span></p>
+      <button class="button button--navy modal-cta" type="button" data-modal-cta hidden>Discuss your program <span aria-hidden="true">→</span></button>
+    </div>
+  </dialog>
