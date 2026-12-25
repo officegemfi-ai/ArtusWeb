@@ -3886,7 +3886,7 @@ try {
   function hide() { g.textContent = ''; paths = []; total = 0; svg.style.display = 'none'; }
   function build() {
     g.textContent = ''; paths = [];
-    const P = panel(), hero = box('.ep-hero'), cards = box('.ep-cards', P), regs = box('.ep-regs', P), note = box('.ep-note', P), cta = box('.ep-cta');
+    const P = panel(), hero = box('.ep-hero'), cards = box('.ep-cards', P), regs = box('.ep-regs', P), note = box('.ep-note', P), more = box('.x-insights'), cta = box('.ep-cta');
     if (small.matches || !hero || !cards || !cta) return hide();
     const W = main.clientWidth, H = main.scrollHeight;
     const m = cards.l, room = m - 16;                  // the free strip left of the page column: 6px from the window edge, 10px from the column
@@ -3899,7 +3899,7 @@ try {
     const w = Math.max(18, Math.min(banner, room * .62)), amp = Math.max(0, Math.min((room - w) / 2, m * .22, 80)), cx = 6 + room / 2;
     // The centre line: out from under the hero, straight down at first, then slow waves (one about every 1100px)
     // that ease in and out, and finally one soft bend that carries it into the closing band.
-    const y0 = hero.b - 40, endTop = Math.max(regs ? regs.b : 0, note ? note.b : 0);
+    const y0 = hero.b - 40, endTop = Math.max(regs ? regs.b : 0, note ? note.b : 0, more ? more.b : 0);
     const yB = Math.max(y0 + 320, endTop + 14), yE = cta.t + 190, span = yB - y0;
     const per = span / Math.max(1, Math.round(span / 1100));
     const xAt = y => { const t = (y - y0) / span; return cx + amp * ease(t / .22) * ease((1 - t) / .22) * Math.sin(2 * Math.PI * (y - y0) / per); };
